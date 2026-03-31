@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact The GearZone — reach out for product submissions, brand collaborations, or just to say hello. India's budget gaming gear review site." />
+  <title>Contact Us | The GearZone</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+  <header>
+    <nav class="nav container">
+      <a href="index.html" class="nav-logo">The<span>Gear</span>Zone</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="mouse.html">Mouse</a></li>
+        <li><a href="headset.html">Headset</a></li>
+        <li><a href="keyboard.html">Keyboard</a></li>
+        <li><a href="guides.html">Setup Guides</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a><span>/</span><span>Contact</span>
+        </div>
+        <p class="section-title">📬 Contact Us</p>
+        <h1>Get In Touch</h1>
+        <p style="color:var(--text-secondary);margin-top:0.75rem;max-width:520px;">Questions? Product suggestions? Brand collab? We'd love to hear from you. We usually reply within 24 hours.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid">
+
+          <!-- LEFT: Contact Info -->
+          <div class="contact-info">
+
+            <div class="contact-item">
+              <div class="contact-icon">✉️</div>
+              <div>
+                <h4>Email</h4>
+                <p>hello@thegearzone.in</p>
+                <p style="font-size:0.78rem;color:var(--text-muted);margin-top:2px;">Replies within 24 hours</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">💬</div>
+              <div>
+                <h4>Discord</h4>
+                <p>discord.gg/gearzone</p>
+                <p style="font-size:0.78rem;color:var(--text-muted);margin-top:2px;">2,000+ Indian gamers</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">📷</div>
+              <div>
+                <h4>Instagram</h4>
+                <p>@TheGearZoneIN</p>
+                <p style="font-size:0.78rem;color:var(--text-muted);margin-top:2px;">Setup photos & gear drops</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">🤝</div>
+              <div>
+                <h4>Brand Collaborations</h4>
+                <p>brands@thegearzone.in</p>
+                <p style="font-size:0.78rem;color:var(--text-muted);margin-top:2px;">For product review inquiries</p>
+              </div>
+            </div>
+
+            <!-- FAQ mini -->
+            <div style="background:var(--bg-card);border:1px solid var(--border-card);border-radius:var(--radius-md);padding:1.5rem;margin-top:0.5rem;">
+              <h4 style="font-family:var(--font-display);font-size:0.7rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--neon);margin-bottom:1rem;">Quick FAQs</h4>
+              <div style="display:flex;flex-direction:column;gap:0.75rem;">
+                <div>
+                  <p style="font-size:0.85rem;font-weight:600;color:var(--text-primary);">Do you accept paid reviews?</p>
+                  <p style="font-size:0.8rem;color:var(--text-secondary);">No. We don't accept payment for reviews. We earn through affiliate links only.</p>
+                </div>
+                <div>
+                  <p style="font-size:0.85rem;font-weight:600;color:var(--text-primary);">Can I suggest a product to review?</p>
+                  <p style="font-size:0.8rem;color:var(--text-secondary);">Yes! Use the form and select "Product Suggestion." We love community suggestions.</p>
+                </div>
+                <div>
+                  <p style="font-size:0.85rem;font-weight:600;color:var(--text-primary);">I found incorrect pricing. What do I do?</p>
+                  <p style="font-size:0.8rem;color:var(--text-secondary);">Prices change often! Email us and we'll update it within 24 hours. Thanks for helping!</p>
+                </div>
+              </div>
+            </div>
+
+          </div><!-- end contact-info -->
+
+          <!-- RIGHT: Contact Form -->
+          <div class="contact-form">
+            <h2 style="font-family:var(--font-display);font-size:1rem;font-weight:700;letter-spacing:0.06em;color:var(--neon);text-transform:uppercase;margin-bottom:1.5rem;">Send a Message</h2>
+
+            <form id="contactForm" novalidate>
+
+              <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+                <div class="form-group">
+                  <label for="name">Name *</label>
+                  <input type="text" id="name" name="name" placeholder="Your name" required />
+                </div>
+                <div class="form-group">
+                  <label for="email">Email *</label>
+                  <input type="email" id="email" name="email" placeholder="you@email.com" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <select id="subject" name="subject">
+                  <option value="">Select a topic</option>
+                  <option value="product-suggestion">Product Suggestion</option>
+                  <option value="price-correction">Price Correction</option>
+                  <option value="brand-collab">Brand Collaboration</option>
+                  <option value="general">General Question</option>
+                  <option value="bug">Report a Bug</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" placeholder="Tell us what's on your mind..." required></textarea>
+              </div>
+
+              <div class="form-group" style="display:flex;align-items:flex-start;gap:10px;">
+                <input type="checkbox" id="agree" name="agree" style="width:auto;margin-top:3px;" />
+                <label for="agree" style="font-size:0.8rem;text-transform:none;letter-spacing:0;color:var(--text-muted);">
+                  I agree to The GearZone's <a href="#" style="color:var(--neon);">Privacy Policy</a>. We never spam or sell your data.
+                </label>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;padding:0.8rem;">
+                Send Message ↗
+              </button>
+
+            </form>
+          </div><!-- end contact-form -->
+
+        </div><!-- end contact-grid -->
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">The<span>Gear</span>Zone</a>
+          <p>India's go-to resource for budget gaming gear. Honest reviews, real prices, zero fluff.</p>
+          <div class="social-links" style="margin-top:1.25rem;">
+            <a href="#" class="social-link" aria-label="YouTube">▶</a>
+            <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+            <a href="#" class="social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="social-link" aria-label="Discord">💬</a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>Pages</h4><ul>
+          <li><a href="mouse.html">Gaming Mouse</a></li>
+          <li><a href="headset.html">Gaming Headset</a></li>
+          <li><a href="keyboard.html">Gaming Keyboard</a></li>
+          <li><a href="guides.html">Setup Guides</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Info</h4><ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="index.html#disclaimer">Disclaimer</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>By Budget</h4><ul>
+          <li><a href="#">Under ₹500</a></li>
+          <li><a href="#">₹500 – ₹1,500</a></li>
+          <li><a href="#">₹1,500 – ₹3,000</a></li>
+          <li><a href="#">₹3,000+</a></li>
+        </ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 The GearZone. All rights reserved.</span>
+        <span>Built for Indian Gamers 🎮 | <a href="index.html#disclaimer">Affiliate Disclosure</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" aria-label="Back to top">↑</button>
+  <script src="main.js"></script>
+</body>
+</html>
